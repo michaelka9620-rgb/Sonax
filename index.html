@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Генератор 5-значних випадкових чисел (без повторів)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Генератор 5-значних чисел</h1>
+    <p>Діапазон: <strong>00000</strong> — <strong>99999</strong>. Числа не повторюються.</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <div class="row">
+        <label for="count">Кількість одночасно:</label>
+        <input type="number" id="count" min="1" max="1000" value="1">
+        <button id="generateBtn">Згенерувати</button>
+      </div>
+
+      <div class="row small">
+        <button id="peekBtn">Показати наступні 10 (не витрачає)</button>
+        <button id="exportBtn">Експортувати використані (CSV)</button>
+        <button id="resetBtn" class="danger">Скинути всі (очистити пам'ять)</button>
+      </div>
+
+      <div class="status">
+        <div>Згенеровано: <span id="usedCount">0</span></div>
+        <div>Залишилось: <span id="remainingCount">100000</span></div>
+      </div>
+    </section>
+
+    <section class="result">
+      <h2>Результат</h2>
+      <div id="resultArea" class="result-area">Натисни «Згенерувати»</div>
+      <div id="historyArea" class="history-area">
+        <h3>Останні згенеровані</h3>
+        <ol id="historyList"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Random 5-digit Generator — michaelka9620-rgb</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
